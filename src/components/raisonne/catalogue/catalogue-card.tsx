@@ -255,7 +255,7 @@ function CardPlate({ entry }: { entry: CatalogueEntry }) {
     <div
       role="img"
       aria-label={`${entry.title}. ${emptyMediaLabel(entry)}.`}
-      className={cn('flex aspect-square w-full flex-col justify-between rounded-lg p-3', MEDIA_FRAME_CLASS)}
+      className={cn('flex aspect-[4/5] w-full flex-col justify-between rounded-lg p-3', MEDIA_FRAME_CLASS)}
     >
       <span className="text-xs text-muted-foreground">{entry.typeLabel}</span>
       <span className="self-end font-mono text-xs text-muted-foreground/70 tabular-nums">{entry.year ?? ''}</span>
@@ -312,7 +312,7 @@ export function CatalogueCardSkeleton({
 }) {
   return (
     <div className={cn('flex flex-col gap-2.5', className)} aria-hidden>
-      <Skeleton className="aspect-square w-full rounded-lg" />
+      <Skeleton className="aspect-[4/5] w-full rounded-lg" />
       {density === 'sheet' ? null : (
         <div className="flex flex-col gap-1.5">
           <Skeleton className="h-4 w-2/3" />

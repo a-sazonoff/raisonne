@@ -186,7 +186,7 @@ export function CatalogueSections({
                 alt=""
                 sizes={GRID_SIZES}
                 fit="cover"
-                className="aspect-[4/3] transition-opacity group-hover/section:opacity-90"
+                className="aspect-[4/5] transition-opacity group-hover/section:opacity-90"
               />
               <div className="flex min-w-0 flex-col gap-1">
                 <h3 className="flex items-baseline gap-2 text-sm font-medium">

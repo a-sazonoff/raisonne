@@ -80,7 +80,7 @@ export function WorkCard({
 export function WorkCardSkeleton({ className }: { className?: string }) {
   return (
     <div className={cn('flex flex-col gap-2.5', className)} aria-hidden>
-      <Skeleton className="aspect-square w-full rounded-lg" />
+      <Skeleton className="aspect-[4/5] w-full rounded-lg" />
       <div className="flex flex-col gap-1.5">
         <Skeleton className="h-4 w-3/4" />
         <Skeleton className="h-3 w-1/3" />

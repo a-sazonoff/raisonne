@@ -35,7 +35,7 @@ export function RecordCard({
 
   const inner = (
     <>
-      <div className="relative aspect-square w-full overflow-hidden rounded-lg bg-muted dark:bg-muted/40">
+      <div className="relative aspect-[4/5] w-full overflow-hidden rounded-lg bg-muted dark:bg-muted/40">
         {preview.image ? (
           <Image
             src={preview.image.src}
@@ -123,7 +123,7 @@ export function RecordCardGrid({
 export function RecordCardSkeleton({ className }: { className?: string }) {
   return (
     <div className={cn('flex flex-col gap-2.5', className)} aria-hidden>
-      <Skeleton className="aspect-square w-full rounded-lg" />
+      <Skeleton className="aspect-[4/5] w-full rounded-lg" />
       <Skeleton className="h-4 w-2/3" />
       <Skeleton className="h-3 w-1/2" />
     </div>

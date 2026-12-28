@@ -11,7 +11,7 @@ import { isAnimatedImage, MEDIA_FRAME_CLASS, stageStill } from './lib';
 
 /**
  * The still of a work or a series cover, in a frame the caller sizes
- * (square by default; pass an aspect or height class to change it).
+ * (4:5 vertical by default; pass an aspect or height class to change it).
  *
  * Pass alt="" when a caption next to the frame already names the work (cards).
  *
@@ -71,7 +71,7 @@ export function MediaStill({
       data-height={media?.height ?? undefined}
       className={cn(
         'relative block w-full overflow-hidden',
-        fill ? 'absolute inset-0 h-full rounded-none' : 'aspect-square rounded-lg',
+        fill ? 'absolute inset-0 h-full rounded-none' : 'aspect-[4/5] rounded-lg',
         MEDIA_FRAME_CLASS,
         className,
       )}

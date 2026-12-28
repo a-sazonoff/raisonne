@@ -143,6 +143,8 @@ export function siteNav(
 
   const insights = compact([
     { href: '/about', label: 'About', description: `Who ${data.artist.name} is and how the work is made.` },
+    { href: '/foundation', label: 'Foundation', description: 'Mission, heritage preservation, and roadmap.' },
+    { href: '/projects', label: 'Projects', description: 'Beit Kletzel cultural center and initiatives.' },
     data.press.length > 0
       ? { href: '/press', label: 'Press & media', description: 'Articles, interviews and talks.', count: data.press.length }
       : null,

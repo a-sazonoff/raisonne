@@ -94,14 +94,20 @@ export function StudioCarousel({
             className="w-full shrink-0 snap-start"
           >
             <figure className="flex flex-col gap-2">
-              <MediaStill
-                media={assetMedia(image)}
-                alt={image.alt ?? `${label}, ${position + 1} of ${images.length}`}
-                sizes="(min-width: 1024px) 50vw, 100vw"
-                fit="cover"
-                priority={position === 0}
-                className="aspect-[4/3]"
-              />
+              <div
+                className="relative w-full overflow-hidden rounded-lg"
+                style={image.width && image.height ? { aspectRatio: `${image.width} / ${image.height}` } : undefined}
+              >
+                <MediaStill
+                  media={assetMedia(image)}
+                  alt={image.alt ?? `${label}, ${position + 1} of ${images.length}`}
+                  sizes="(min-width: 1024px) 50vw, 100vw"
+                  fit={image.width && image.height ? 'contain' : 'cover'}
+                  fill={Boolean(image.width && image.height)}
+                  priority={position === 0}
+                  className={image.width && image.height ? undefined : 'aspect-[4/5]'}
+                />
+              </div>
               {image.caption ? (
                 <figcaption className="max-w-[40rem] text-sm text-pretty text-muted-foreground">
                   {image.caption}
@@ -145,7 +151,7 @@ export function StudioCarouselSkeleton({ className }: { className?: string }) {
   return (
     <div role="status" className={cn('flex flex-col gap-3', className)}>
       <span className="sr-only">Loading the studio photographs</span>
-      <Skeleton aria-hidden className="aspect-[4/3] w-full rounded-lg" />
+      <Skeleton aria-hidden className="aspect-[4/5] w-full rounded-lg" />
       <Skeleton aria-hidden className="h-4 w-56 max-w-full" />
     </div>
   );

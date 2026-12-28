@@ -76,7 +76,7 @@ export function siteNav(
 ): NavGroup[] {
   const { settings } = data;
   const installations = data.installations.length + data.immersives.length;
-  const hasCatalogue = data.series.length > 0 || data.works.length > 0;
+  const hasCatalogue = data.series.length > 0 || data.works.length > 0 || data.physicalWorks.length > 0;
 
   const series = data.series.filter(item => !item.hidden && item.kind !== 'one-of-one');
   const oneOfOneSeries = data.series.filter(item => !item.hidden && item.kind === 'one-of-one');

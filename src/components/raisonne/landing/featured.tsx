@@ -182,18 +182,18 @@ function recordList(data: SiteData, type: RecordRef['type']): SimpleRecord[] {
  */
 const BENTO_SPANS = [
   'lg:col-span-2 lg:row-span-2',
-  'lg:col-span-2',
   'lg:col-span-1',
   'lg:col-span-1',
-  'lg:col-span-2',
-  'lg:col-span-2',
+  'lg:col-span-1',
+  'lg:col-span-1',
+  'lg:col-span-1',
 ] as const;
 
 function bentoSpan(index: number, count: number): string {
   if (count < 3) return '';
-  if (count === 3) return ['sm:col-span-2 sm:row-span-2', 'sm:col-span-2', 'sm:col-span-2'][index] ?? '';
-  if (count === 4) return ['lg:col-span-2 lg:row-span-2', 'lg:col-span-2', 'lg:col-span-1', 'lg:col-span-1'][index] ?? '';
-  if (count === 5 && index === 4) return 'lg:col-span-4';
+  if (count === 3) return ['sm:col-span-2 sm:row-span-2', 'sm:col-span-1', 'sm:col-span-1'][index] ?? '';
+  if (count === 4) return ['lg:col-span-2 lg:row-span-2', 'lg:col-span-1', 'lg:col-span-1', 'lg:col-span-3'][index] ?? '';
+  if (count === 5 && index === 4) return 'lg:col-span-2';
   return BENTO_SPANS[index] ?? '';
 }
 
@@ -209,12 +209,12 @@ export function FeaturedGrid({ items, className }: { items: FeaturedItem[]; clas
     <ul
       data-slot="featured"
       className={cn(
-        'grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4 lg:auto-rows-[220px]',
+        'grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 lg:auto-rows-[360px]',
         className,
       )}
     >
       {shown.map((item, index) => (
-        <li key={item.key} className={cn('min-h-[220px] min-w-0', bentoSpan(index, shown.length))}>
+        <li key={item.key} className={cn('min-h-[280px] min-w-0', bentoSpan(index, shown.length))}>
           <Link
             href={item.href}
             data-teaser-host=""
@@ -229,8 +229,8 @@ export function FeaturedGrid({ items, className }: { items: FeaturedItem[]; clas
               priority={index === 0}
               sizes={
                 index === 0
-                  ? '(min-width: 1024px) 50vw, 100vw'
-                  : '(min-width: 1024px) 25vw, 50vw'
+                  ? '(min-width: 1024px) 66vw, 100vw'
+                  : '(min-width: 1024px) 33vw, 50vw'
               }
             />
             {item.teaser ? <CardTeaser src={item.teaser} /> : null}
@@ -255,11 +255,11 @@ export function FeaturedGridSkeleton({ items = 6, className }: { items?: number;
   return (
     <div
       role="status"
-      className={cn('grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4 lg:auto-rows-[220px]', className)}
+      className={cn('grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 lg:auto-rows-[360px]', className)}
     >
       <span className="sr-only">Loading the featured work</span>
       {Array.from({ length: count }, (_, index) => (
-        <div key={index} aria-hidden className={cn('min-h-[220px]', bentoSpan(index, count))}>
+        <div key={index} aria-hidden className={cn('min-h-[280px]', bentoSpan(index, count))}>
           <Skeleton className="h-full w-full rounded-lg" />
         </div>
       ))}

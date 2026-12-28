@@ -26,6 +26,109 @@
   "works": [],
   "exhibitions": [
     {
+      "id": "exh-00",
+      "slug": "kamni-kholmy-i-lyudi-ierusalim-veniamina-kletselya",
+      "featured": true,
+      "history": true,
+      "year": 2026,
+      "startDate": "2026-01-01",
+      "title": "Камни, холмы и люди: Иерусалим Вениамина Клецеля",
+      "venue": "Beit Kletzel Foundation (Израиль)",
+      "city": "Иерусалим",
+      "country": "Израиль",
+      "kind": "solo",
+      "format": "Онлайн-ретроспектива",
+      "curator": "Антон Сазонов",
+      "url": "https://moreshet.space/s/moreshet/page/Veniamin-Kletsels-Jerusalem-Part-1",
+      "virtualTourUrl": "https://moreshet.space/s/moreshet/page/Veniamin-Kletsels-Jerusalem-Part-1",
+      "description": "Онлайн-ретроспектива художника Вениамина Клецеля (1932–2021) впервые представляет широкой аудитории творческий путь мастера как историю художественной и человеческой трансформации. Экспозиция прослеживает движение художника через три города – из Ташкента, через Самару, в Иерусалим – и несколько художественных школ – от «туркестанского авангарда» и «Бубнового валета» к экспрессионизму иерусалимского периода. Через судьбу и полотна Клецеля мы исследуем целое поколение репатриантов, превративших личный опыт переезда, ностальгии и обретения дома в часть культурного ландшафта Израиля.",
+      "tags": [
+        "Советские евреи",
+        "Иерусалим"
+      ],
+      "cover": {
+        "kind": "image",
+        "src": "/images/works/kletzel-037.jpg",
+        "poster": null,
+        "alt": "Солнечный день. Иерусалим",
+        "caption": "Солнечный день. Иерусалим, 2017",
+        "width": 1600,
+        "height": 1313
+      },
+      "aboutTitle": "О выставке",
+      "about": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Онлайн-ретроспектива художника Вениамина Клецеля (1932–2021) впервые представляет широкой аудитории творческий путь мастера как историю художественной и человеческой трансформации. Экспозиция прослеживает движение художника через три города – из Ташкента, через Самару, в Иерусалим – и несколько художественных школ – от «туркестанского авангарда» и «Бубнового валета» к экспрессионизму иерусалимского периода. Через судьбу и полотна Клецеля мы исследуем целое поколение репатриантов, превративших личный опыт переезда, ностальгии и обретения дома в часть культурного ландшафта Израиля."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Партнер проекта: ",
+                "bold": true
+              },
+              {
+                "text": "Российский еврейский конгресс"
+              }
+            ],
+            [
+              {
+                "text": "Организатор: ",
+                "bold": true
+              },
+              {
+                "text": "Beit Kletzel Foundation (Израиль)",
+                "href": "https://moreshet.space/s/moreshet/item/5213"
+              }
+            ],
+            [
+              {
+                "text": "Куратор: ",
+                "bold": true
+              },
+              {
+                "text": "Антон Сазонов"
+              }
+            ],
+            [
+              {
+                "text": "Дата: ",
+                "bold": true
+              },
+              {
+                "text": "2026"
+              }
+            ],
+            [
+              {
+                "text": "Сюжеты: ",
+                "bold": true
+              },
+              {
+                "text": "Советские евреи, Иерусалим"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Открыть выставку на moreshet.space →",
+              "href": "https://moreshet.space/s/moreshet/page/Veniamin-Kletsels-Jerusalem-Part-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "exh-01",
       "year": 2023,
       "title": "Сын трех городов",
@@ -34,7 +137,6 @@
       "country": "Россия",
       "kind": "solo",
       "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D1%86%D0%B5%D0%BB%D1%8C,_%D0%92%D0%B5%D0%BD%D0%B8%D0%B0%D0%BC%D0%B8%D0%BD_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
-      "startDate": "2023-07",
       "curator": "Г. Матвеева-Финкельштейн"
     },
     {
@@ -45,8 +147,7 @@
       "city": "Самара",
       "country": "Россия",
       "kind": "solo",
-      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D1%86%D0%B5%D0%BB%D1%8C,_%D0%92%D0%B5%D0%BD%D0%B8%D0%B0%D0%BC%D0%B8%D0%BD_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
-      "startDate": "2019-11"
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D1%86%D0%B5%D0%BB%D1%8C,_%D0%92%D0%B5%D0%BD%D0%B8%D0%B0%D0%BC%D0%B8%D0%BD_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87"
     },
     {
       "id": "exh-03",
@@ -66,8 +167,7 @@
       "city": "Иерусалим",
       "country": "Израиль",
       "kind": "solo",
-      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D1%86%D0%B5%D0%BB%D1%8C,_%D0%92%D0%B5%D0%BD%D0%B8%D0%B0%D0%BC%D0%B8%D0%BD_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
-      "startDate": "2017-12"
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D1%86%D0%B5%D0%BB%D1%8C,_%D0%92%D0%B5%D0%BD%D0%B8%D0%B0%D0%BC%D0%B8%D0%BD_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87"
     },
     {
       "id": "exh-05",

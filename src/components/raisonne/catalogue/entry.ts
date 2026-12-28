@@ -344,7 +344,7 @@ export function physicalWorkEntry(record: PhysicalWork): CatalogueEntry {
     externalHref: null,
     media: assetMedia(record.cover),
     hoverStill: null,
-    fit: 'cover',
+    fit: record.medium === 'Графика' ? 'contain' : 'cover',
     year: record.year,
     date: record.year !== null ? `${record.year}-06-30` : null,
     kind: record.medium ? term(record.medium) : null,

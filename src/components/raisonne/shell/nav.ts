@@ -79,6 +79,9 @@ export function siteNav(
   const hasCatalogue = data.series.length > 0 || data.works.length > 0 || data.physicalWorks.length > 0;
 
   const series = data.series.filter(item => !item.hidden && item.kind !== 'one-of-one');
+  const graphicsCount = data.physicalWorks.filter(
+    item => item.medium === 'Графика' || item.materials?.includes('Графика') || item.tags?.includes('Графика'),
+  ).length;
   const oneOfOneSeries = data.series.filter(item => !item.hidden && item.kind === 'one-of-one');
   const oneOfOneWorks = data.works.filter(
     work => !work.hidden && work.oneOfOne && !oneOfOneSeries.some(item => item.slug === work.seriesSlug),
@@ -103,6 +106,14 @@ export function siteNav(
     // section wins when settings give one.
     hasCatalogue
       ? { href: '/works', label: worksLabel(settings, 'Index'), description: 'The whole catalogue, in one list.' }
+      : null,
+    graphicsCount > 0
+      ? {
+          href: `/works?medium=${encodeURIComponent('Графика')}`,
+          label: 'Графика',
+          description: 'Drawings and graphic works on paper.',
+          count: graphicsCount,
+        }
       : null,
     series.length > 0
       ? {

@@ -3789,6 +3789,502 @@
       "availability": "Частная коллекция G",
       "seriesSlug": null,
       "workIds": []
+    },
+    {
+      "slug": "kletzel-graphics-01",
+      "title": "Графика № 1",
+      "subtitle": null,
+      "description": null,
+      "year": null,
+      "cover": {
+        "kind": "image",
+        "src": "/images/works/graphics-01.jpg",
+        "poster": null,
+        "alt": "Вениамин Клецель. Графика № 1",
+        "caption": null,
+        "width": 456,
+        "height": 650
+      },
+      "tags": [
+        "Графика"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Графика",
+      "dimensions": null,
+      "materials": [
+        "Графика"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-graphics-02",
+      "title": "Графика № 2",
+      "subtitle": null,
+      "description": null,
+      "year": null,
+      "cover": {
+        "kind": "image",
+        "src": "/images/works/graphics-02.jpg",
+        "poster": null,
+        "alt": "Вениамин Клецель. Графика № 2",
+        "caption": null,
+        "width": 800,
+        "height": 561
+      },
+      "tags": [
+        "Графика"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Графика",
+      "dimensions": null,
+      "materials": [
+        "Графика"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-graphics-03",
+      "title": "Графика № 3",
+      "subtitle": null,
+      "description": null,
+      "year": null,
+      "cover": {
+        "kind": "image",
+        "src": "/images/works/graphics-03.jpg",
+        "poster": null,
+        "alt": "Вениамин Клецель. Графика № 3",
+        "caption": null,
+        "width": 800,
+        "height": 561
+      },
+      "tags": [
+        "Графика"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Графика",
+      "dimensions": null,
+      "materials": [
+        "Графика"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-graphics-04",
+      "title": "Графика № 4",
+      "subtitle": null,
+      "description": null,
+      "year": null,
+      "cover": {
+        "kind": "image",
+        "src": "/images/works/graphics-04.jpg",
+        "poster": null,
+        "alt": "Вениамин Клецель. Графика № 4",
+        "caption": null,
+        "width": 800,
+        "height": 561
+      },
+      "tags": [
+        "Графика"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Графика",
+      "dimensions": null,
+      "materials": [
+        "Графика"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-graphics-05",
+      "title": "Графика № 5",
+      "subtitle": null,
+      "description": null,
+      "year": null,
+      "cover": {
+        "kind": "image",
+        "src": "/images/works/graphics-05.jpg",
+        "poster": null,
+        "alt": "Вениамин Клецель. Графика № 5",
+        "caption": null,
+        "width": 800,
+        "height": 561
+      },
+      "tags": [
+        "Графика"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Графика",
+      "dimensions": null,
+      "materials": [
+        "Графика"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-graphics-06",
+      "title": "Графика № 6",
+      "subtitle": null,
+      "description": null,
+      "year": null,
+      "cover": {
+        "kind": "image",
+        "src": "/images/works/graphics-06.jpg",
+        "poster": null,
+        "alt": "Вениамин Клецель. Графика № 6",
+        "caption": null,
+        "width": 800,
+        "height": 561
+      },
+      "tags": [
+        "Графика"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Графика",
+      "dimensions": null,
+      "materials": [
+        "Графика"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-graphics-07",
+      "title": "Графика № 7",
+      "subtitle": null,
+      "description": null,
+      "year": null,
+      "cover": {
+        "kind": "image",
+        "src": "/images/works/graphics-07.jpg",
+        "poster": null,
+        "alt": "Вениамин Клецель. Графика № 7",
+        "caption": null,
+        "width": 800,
+        "height": 561
+      },
+      "tags": [
+        "Графика"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Графика",
+      "dimensions": null,
+      "materials": [
+        "Графика"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-graphics-08",
+      "title": "Графика № 8",
+      "subtitle": null,
+      "description": null,
+      "year": null,
+      "cover": {
+        "kind": "image",
+        "src": "/images/works/graphics-08.jpg",
+        "poster": null,
+        "alt": "Вениамин Клецель. Графика № 8",
+        "caption": null,
+        "width": 800,
+        "height": 561
+      },
+      "tags": [
+        "Графика"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Графика",
+      "dimensions": null,
+      "materials": [
+        "Графика"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-graphics-09",
+      "title": "Графика № 9",
+      "subtitle": null,
+      "description": null,
+      "year": null,
+      "cover": {
+        "kind": "image",
+        "src": "/images/works/graphics-09.jpg",
+        "poster": null,
+        "alt": "Вениамин Клецель. Графика № 9",
+        "caption": null,
+        "width": 800,
+        "height": 561
+      },
+      "tags": [
+        "Графика"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Графика",
+      "dimensions": null,
+      "materials": [
+        "Графика"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-graphics-10",
+      "title": "Графика № 10",
+      "subtitle": null,
+      "description": null,
+      "year": null,
+      "cover": {
+        "kind": "image",
+        "src": "/images/works/graphics-10.jpg",
+        "poster": null,
+        "alt": "Вениамин Клецель. Графика № 10",
+        "caption": null,
+        "width": 800,
+        "height": 561
+      },
+      "tags": [
+        "Графика"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Графика",
+      "dimensions": null,
+      "materials": [
+        "Графика"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-graphics-11",
+      "title": "Графика № 11",
+      "subtitle": null,
+      "description": null,
+      "year": null,
+      "cover": {
+        "kind": "image",
+        "src": "/images/works/graphics-11.jpg",
+        "poster": null,
+        "alt": "Вениамин Клецель. Графика № 11",
+        "caption": null,
+        "width": 800,
+        "height": 561
+      },
+      "tags": [
+        "Графика"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Графика",
+      "dimensions": null,
+      "materials": [
+        "Графика"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-graphics-12",
+      "title": "Графика № 12",
+      "subtitle": null,
+      "description": null,
+      "year": null,
+      "cover": {
+        "kind": "image",
+        "src": "/images/works/graphics-12.jpg",
+        "poster": null,
+        "alt": "Вениамин Клецель. Графика № 12",
+        "caption": null,
+        "width": 800,
+        "height": 561
+      },
+      "tags": [
+        "Графика"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Графика",
+      "dimensions": null,
+      "materials": [
+        "Графика"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-graphics-13",
+      "title": "Графика № 13",
+      "subtitle": null,
+      "description": null,
+      "year": null,
+      "cover": {
+        "kind": "image",
+        "src": "/images/works/graphics-13.jpg",
+        "poster": null,
+        "alt": "Вениамин Клецель. Графика № 13",
+        "caption": null,
+        "width": 800,
+        "height": 561
+      },
+      "tags": [
+        "Графика"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Графика",
+      "dimensions": null,
+      "materials": [
+        "Графика"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-graphics-14",
+      "title": "Графика № 14",
+      "subtitle": null,
+      "description": null,
+      "year": null,
+      "cover": {
+        "kind": "image",
+        "src": "/images/works/graphics-14.jpg",
+        "poster": null,
+        "alt": "Вениамин Клецель. Графика № 14",
+        "caption": null,
+        "width": 800,
+        "height": 561
+      },
+      "tags": [
+        "Графика"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Графика",
+      "dimensions": null,
+      "materials": [
+        "Графика"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-graphics-15",
+      "title": "Графика № 15",
+      "subtitle": null,
+      "description": null,
+      "year": null,
+      "cover": {
+        "kind": "image",
+        "src": "/images/works/graphics-15.jpg",
+        "poster": null,
+        "alt": "Вениамин Клецель. Графика № 15",
+        "caption": null,
+        "width": 800,
+        "height": 561
+      },
+      "tags": [
+        "Графика"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Графика",
+      "dimensions": null,
+      "materials": [
+        "Графика"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-graphics-16",
+      "title": "Графика № 16",
+      "subtitle": null,
+      "description": null,
+      "year": null,
+      "cover": {
+        "kind": "image",
+        "src": "/images/works/graphics-16.jpg",
+        "poster": null,
+        "alt": "Вениамин Клецель. Графика № 16",
+        "caption": null,
+        "width": 800,
+        "height": 561
+      },
+      "tags": [
+        "Графика"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Графика",
+      "dimensions": null,
+      "materials": [
+        "Графика"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
     }
   ],
   "landing": {
@@ -3812,7 +4308,7 @@
     "hero": {
       "eyebrow": "Catalogue raisonné · 1932–2021",
       "headline": "Вениамин Клецель",
-      "subtitle": "54 живописные работы: студийная съёмка, описания, подписи и обороты холстов",
+      "subtitle": "54 живописные работы и 16 графических листов: студийная съёмка, описания, подписи и обороты холстов",
       "primaryCta": {
         "label": "Смотреть все работы",
         "href": "/physical-works",

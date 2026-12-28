@@ -276,8 +276,18 @@ export function SiteFooter({
  */
 function footerColumns(groups: readonly NavGroup[]): NavGroup[] {
   const columns: NavGroup[] = [];
+  const standalone = new Set(['about', 'foundation', 'projects']);
   for (const group of groups) {
     if (group.items.length === 0) continue;
+    if (standalone.has(group.id)) {
+      const target = columns.find(column => column.id === 'pages');
+      if (target) {
+        target.items = [...target.items, ...group.items];
+      } else {
+        columns.push({ id: 'pages', label: 'About', items: [...group.items] });
+      }
+      continue;
+    }
     const foldInto = group.id === 'more' ? columns.find(column => column.id === 'artist') : undefined;
     if (foldInto) {
       foldInto.items = [...foldInto.items, ...group.items];

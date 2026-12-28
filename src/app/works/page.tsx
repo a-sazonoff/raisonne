@@ -1,11 +1,9 @@
 import type { Metadata } from 'next';
 
 import { CatalogueBrowser } from '@/components/raisonne/catalogue/catalogue-browser';
-import { CatalogueSections } from '@/components/raisonne/catalogue/catalogue-sections';
 import { ONE_OF_ONE_TYPE, indexEntries, sectionCounts, type CatalogueTypeFilter } from '@/components/raisonne/catalogue/entry';
 import {
   ALL_VIEWS,
-  isFiltered,
   parseState,
   type CatalogueConfig,
   type RawSearchParams,
@@ -106,15 +104,6 @@ export default async function WorksPage({ searchParams }: { searchParams: Promis
         title={label}
         description={`Everything in the catalogue of ${artist.name}, attributed from the chain itself: series and single works, and the shows, installations and projects around them.`}
       />
-
-      {state.type === null && !isFiltered(state) ? (
-        <Section
-          title="The catalogue"
-          description="Each part of the catalogue, with what it holds today. Pick one, or search everything below."
-        >
-          <CatalogueSections data={data} />
-        </Section>
-      ) : null}
 
       <Section
         title={section?.label ?? 'Everything in the catalogue'}

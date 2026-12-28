@@ -196,7 +196,9 @@ export function MobileNav({
         <nav aria-label="Main" className="flex flex-col gap-6 px-2 pb-6">
           {groups.map(group => (
             <div key={group.id} className="flex flex-col gap-1">
-              <h3 className="px-3 text-xs font-medium tracking-wide text-muted-foreground uppercase">{group.label}</h3>
+              {group.items.length > 1 ? (
+                <h3 className="px-3 text-xs font-medium tracking-wide text-muted-foreground uppercase">{group.label}</h3>
+              ) : null}
               <ul className="flex flex-col gap-0.5">
                 {group.items.map(item => {
                   const active = isActivePath(pathname, item.href);

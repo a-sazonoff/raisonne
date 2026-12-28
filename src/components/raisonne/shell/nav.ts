@@ -142,9 +142,6 @@ export function siteNav(
   ]);
 
   const insights = compact([
-    { href: '/about', label: 'About', description: `Who ${data.artist.name} is and how the work is made.` },
-    { href: '/foundation', label: 'Foundation', description: 'Mission, heritage preservation, and roadmap.' },
-    { href: '/projects', label: 'Projects', description: 'Beit Kletzel cultural center and initiatives.' },
     data.press.length > 0
       ? { href: '/press', label: 'Press & media', description: 'Articles, interviews and talks.', count: data.press.length }
       : null,
@@ -162,6 +159,21 @@ export function siteNav(
       : [];
 
   return [
+    {
+      id: 'about',
+      label: 'About',
+      items: [{ href: '/about', label: 'About', description: `Who ${data.artist.name} is and how the work is made.` }],
+    },
+    {
+      id: 'foundation',
+      label: 'Foundation',
+      items: [{ href: '/foundation', label: 'Foundation', description: 'Mission, heritage preservation, and roadmap.' }],
+    },
+    {
+      id: 'projects',
+      label: 'Projects',
+      items: [{ href: '/projects', label: 'Projects', description: 'Beit Kletzel cultural center and initiatives.' }],
+    },
     { id: 'insights', label: 'Insights', items: insights },
     { id: 'catalog', label: 'Catalog', items: catalog },
     shop.length > 0 ? { id: 'shop', label: 'Shop', items: shop } : null,

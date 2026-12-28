@@ -42,8 +42,9 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# the artist's own fixture data (built locally, never in the public repo)
-src/fixtures/local/
+# the artist's own fixture data (built locally; only the public site.json is committed)
+src/fixtures/local/*
+!src/fixtures/local/site.json
 
 # orders and commission briefs written by the JSON store. They carry a name,
 # a postal address and an email, so they never belong in the repository.

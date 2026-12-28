@@ -1,0 +1,670 @@
+{
+  "artist": {
+    "name": "Вениамин Клецель",
+    "tagline": "Каталог-резоне живописных работ",
+    "statement": null,
+    "bio": null,
+    "location": null,
+    "portrait": null,
+    "links": [],
+    "wallets": []
+  },
+  "series": [],
+  "works": [],
+  "exhibitions": [],
+  "awards": [],
+  "press": [],
+  "physicalWorks": [
+    {
+      "slug": "kletzel-001",
+      "title": "На пленере",
+      "subtitle": null,
+      "description": null,
+      "year": null,
+      "cover": null,
+      "tags": [
+        "ДВП",
+        "Масло"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "ДВП, масло",
+      "dimensions": "100 x 182 см",
+      "materials": [
+        "ДВП",
+        "Масло"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-002",
+      "title": "Автопортрет в красном",
+      "subtitle": null,
+      "description": null,
+      "year": 1974,
+      "cover": {
+        "kind": "image",
+        "src": "/images/works/KLETZEL_010_0000_FRONT_1.jpg",
+        "poster": null,
+        "alt": "Автопортрет в красном, лицевая сторона",
+        "caption": null,
+        "width": 2024,
+        "height": 2500
+      },
+      "tags": [
+        "Холст",
+        "Масло"
+      ],
+      "featured": true,
+      "story": [
+        {
+          "type": "gallery",
+          "id": "kletzel-002-details",
+          "title": "Детали и оборот",
+          "aside": null,
+          "items": [
+            {
+              "kind": "image",
+              "src": "/images/works/KLETZEL_010_0000_SIGNATURE_1.jpg",
+              "poster": null,
+              "alt": "Автопортрет в красном, подпись (1)",
+              "caption": null,
+              "width": 1670,
+              "height": 2500
+            },
+            {
+              "kind": "image",
+              "src": "/images/works/KLETZEL_010_0000_SIGNATURE_2.jpg",
+              "poster": null,
+              "alt": "Автопортрет в красном, подпись (2)",
+              "caption": null,
+              "width": 1662,
+              "height": 2500
+            },
+            {
+              "kind": "image",
+              "src": "/images/works/KLETZEL_010_0000_VERSO.jpg",
+              "poster": null,
+              "alt": "Автопортрет в красном, оборот холста",
+              "caption": "На обороте: «КЛЕЦЕЛЬ / дар от Вили / 11/II-78 г. / Куйбышев / пис. 1974 г.» и «Автопортрет в красном»",
+              "width": 2054,
+              "height": 2500
+            }
+          ]
+        }
+      ],
+      "seo": null,
+      "medium": "Холст, масло",
+      "dimensions": "80 x 60 см",
+      "materials": [
+        "Холст",
+        "Масло"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-003",
+      "title": "Мужской портрет с собакой",
+      "subtitle": null,
+      "description": null,
+      "year": 1978,
+      "cover": null,
+      "tags": [
+        "ДВП",
+        "Масло"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "ДВП, масло",
+      "dimensions": "114 x 69 см",
+      "materials": [
+        "ДВП",
+        "Масло"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-004",
+      "title": "Женщина в красном",
+      "subtitle": null,
+      "description": null,
+      "year": 1979,
+      "cover": {
+        "kind": "image",
+        "src": "/images/works/KLETZEL_001_0000_FRONT_1.jpg",
+        "poster": null,
+        "alt": "Женщина в красном, лицевая сторона",
+        "caption": null,
+        "width": 1695,
+        "height": 2500
+      },
+      "tags": [
+        "Холст",
+        "Масло"
+      ],
+      "featured": true,
+      "story": [
+        {
+          "type": "gallery",
+          "id": "kletzel-004-details",
+          "title": "Детали и оборот",
+          "aside": null,
+          "items": [
+            {
+              "kind": "image",
+              "src": "/images/works/KLETZEL_001_0000_FRONT_2.jpg",
+              "poster": null,
+              "alt": "Женщина в красном, дополнительный фронтальный вид",
+              "caption": null,
+              "width": 1773,
+              "height": 2500
+            },
+            {
+              "kind": "image",
+              "src": "/images/works/KLETZEL_001_0000_SIGNATURE_1.jpg",
+              "poster": null,
+              "alt": "Женщина в красном, подпись (1)",
+              "caption": null,
+              "width": 1668,
+              "height": 2500
+            },
+            {
+              "kind": "image",
+              "src": "/images/works/KLETZEL_001_0000_SIGNATURE_2.jpg",
+              "poster": null,
+              "alt": "Женщина в красном, подпись (2)",
+              "caption": null,
+              "width": 1668,
+              "height": 2500
+            },
+            {
+              "kind": "image",
+              "src": "/images/works/KLETZEL_001_0000_VERSO.jpg",
+              "poster": null,
+              "alt": "Женщина в красном, оборот холста",
+              "caption": "На обороте: «128 × 86»",
+              "width": 1740,
+              "height": 2500
+            }
+          ]
+        }
+      ],
+      "seo": null,
+      "medium": "Холст, масло",
+      "dimensions": "128 x 86 см",
+      "materials": [
+        "Холст",
+        "Масло"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-005",
+      "title": "Автопортрет с сыном",
+      "subtitle": "Конец 1970-х – начало 1980-х",
+      "description": null,
+      "year": null,
+      "cover": null,
+      "tags": [
+        "Холст",
+        "Масло"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Холст, масло",
+      "dimensions": "122 x 137 см",
+      "materials": [
+        "Холст",
+        "Масло"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-006",
+      "title": "Алик в гостях",
+      "subtitle": "Конец 1970-х – начало 1980-х",
+      "description": null,
+      "year": null,
+      "cover": null,
+      "tags": [
+        "Холст",
+        "Масло"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Холст, масло",
+      "dimensions": "120 x 122 см",
+      "materials": [
+        "Холст",
+        "Масло"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-007",
+      "title": "Беседа (Иван Карпунов и Вениамин Клецель)",
+      "subtitle": null,
+      "description": null,
+      "year": 1981,
+      "cover": null,
+      "tags": [
+        "Холст",
+        "Масло"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Холст, масло",
+      "dimensions": "133 x 122 см",
+      "materials": [
+        "Холст",
+        "Масло"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-008",
+      "title": "Портрет Авидора",
+      "subtitle": null,
+      "description": null,
+      "year": 1998,
+      "cover": null,
+      "tags": [],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": null,
+      "dimensions": "70 x 100 см",
+      "materials": [],
+      "location": "г. Иерусалим",
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-009",
+      "title": "Портрет",
+      "subtitle": null,
+      "description": null,
+      "year": 1998,
+      "cover": null,
+      "tags": [],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": null,
+      "dimensions": "90 x 90 см",
+      "materials": [],
+      "location": "г. Иерусалим",
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-010",
+      "title": "Портрет Абраама",
+      "subtitle": null,
+      "description": null,
+      "year": 2016,
+      "cover": null,
+      "tags": [
+        "Холст",
+        "Акрил"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Холст, акрил",
+      "dimensions": "50 x 50 см",
+      "materials": [
+        "Холст",
+        "Акрил"
+      ],
+      "location": "г. Иерусалим",
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-011",
+      "title": "Художник",
+      "subtitle": null,
+      "description": null,
+      "year": 2016,
+      "cover": null,
+      "tags": [],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": null,
+      "dimensions": "50 x 60 см",
+      "materials": [],
+      "location": "г. Иерусалим",
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-012",
+      "title": "Мужской портрет (Валерий)",
+      "subtitle": null,
+      "description": null,
+      "year": 2016,
+      "cover": null,
+      "tags": [
+        "Холст",
+        "Акрил"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Холст, акрил",
+      "dimensions": "40 x 50 см",
+      "materials": [
+        "Холст",
+        "Акрил"
+      ],
+      "location": "г. Иерусалим",
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-013",
+      "title": "Раздумье",
+      "subtitle": null,
+      "description": null,
+      "year": 2017,
+      "cover": null,
+      "tags": [],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": null,
+      "dimensions": "50 x 70 см",
+      "materials": [],
+      "location": "г. Иерусалим",
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-014",
+      "title": "Несущий вазу",
+      "subtitle": null,
+      "description": "Погрудное изображение условно трактованной фигуры человека с большой прямоугольной головой, несущего на левом плече вазу в виде урны, придерживая ее правой рукой. Левая рука находится на уровне груди. Позади нагромождение квадратных форм, имитирующих стены домов красного, желтого и синего цвета. Работа исполнена в духе примитивизма с сюрреалистическим оттенком.",
+      "year": 2017,
+      "cover": null,
+      "tags": [
+        "Холст",
+        "Акрил"
+      ],
+      "featured": false,
+      "story": [
+        {
+          "type": "text",
+          "id": "kletzel-014-description",
+          "title": "Описание",
+          "columns": 1,
+          "body": "Погрудное изображение условно трактованной фигуры человека с большой прямоугольной головой, несущего на левом плече вазу в виде урны, придерживая ее правой рукой. Левая рука находится на уровне груди. Позади нагромождение квадратных форм, имитирующих стены домов красного, желтого и синего цвета. Работа исполнена в духе примитивизма с сюрреалистическим оттенком.",
+          "moreTitle": null,
+          "more": null,
+          "cta": null
+        }
+      ],
+      "seo": null,
+      "medium": "Холст, акрил",
+      "dimensions": "60 x 50 см",
+      "materials": [
+        "Холст",
+        "Акрил"
+      ],
+      "location": "г. Иерусалим",
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-015",
+      "title": "В мясной лавке",
+      "subtitle": null,
+      "description": "Изображение сидящего в фас на табурете мужчины в белой рубашке и зеленом фартуке. На голове белая шапка.",
+      "year": null,
+      "cover": null,
+      "tags": [
+        "Холст",
+        "Акрил"
+      ],
+      "featured": false,
+      "story": [
+        {
+          "type": "text",
+          "id": "kletzel-015-description",
+          "title": "Описание",
+          "columns": 1,
+          "body": "Изображение сидящего в фас на табурете мужчины в белой рубашке и зеленом фартуке. На голове белая шапка.",
+          "moreTitle": null,
+          "more": null,
+          "cta": null
+        }
+      ],
+      "seo": null,
+      "medium": "Холст, акрил",
+      "dimensions": "50 x 60 см",
+      "materials": [
+        "Холст",
+        "Акрил"
+      ],
+      "location": "г. Иерусалим",
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-016",
+      "title": "Феликс Пахута. Больной художник",
+      "subtitle": null,
+      "description": null,
+      "year": 2017,
+      "cover": null,
+      "tags": [
+        "Холст",
+        "Акрил"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Холст, акрил",
+      "dimensions": "60 x 50 см",
+      "materials": [
+        "Холст",
+        "Акрил"
+      ],
+      "location": "г. Иерусалим",
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-017",
+      "title": "Портрет Арона",
+      "subtitle": null,
+      "description": null,
+      "year": 2018,
+      "cover": null,
+      "tags": [
+        "Холст",
+        "Акрил"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Холст, акрил",
+      "dimensions": "50 x 50 см",
+      "materials": [
+        "Холст",
+        "Акрил"
+      ],
+      "location": "г. Иерусалим",
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-018",
+      "title": "Портрет Валентина",
+      "subtitle": null,
+      "description": null,
+      "year": 2018,
+      "cover": null,
+      "tags": [],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": null,
+      "dimensions": "50 x 60 см",
+      "materials": [],
+      "location": "г. Иерусалим",
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-019",
+      "title": "Житель Меа-Шарима",
+      "subtitle": null,
+      "description": null,
+      "year": 2018,
+      "cover": null,
+      "tags": [
+        "Холст",
+        "Акрил"
+      ],
+      "featured": false,
+      "story": [],
+      "seo": null,
+      "medium": "Холст, акрил",
+      "dimensions": "60 x 80 см",
+      "materials": [
+        "Холст",
+        "Акрил"
+      ],
+      "location": "г. Иерусалим",
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    },
+    {
+      "slug": "kletzel-020",
+      "title": "Перед грозой",
+      "subtitle": null,
+      "description": "Изображен предгрозовой пейзаж, в центре дугообразный берег озера, на противоположном берегу в центре белый одноэтажный дом под голубой крышей, слева от него кипарис, справа в глубине еще один белый дом. В правом нижнем углу у берега две лодки. Небо темно-синее с фиолетовыми сполохами, которые отражаются в воде. В озере отражаются также белые стены дома.",
+      "year": null,
+      "cover": null,
+      "tags": [
+        "Холст",
+        "Акрил"
+      ],
+      "featured": false,
+      "story": [
+        {
+          "type": "text",
+          "id": "kletzel-020-description",
+          "title": "Описание",
+          "columns": 1,
+          "body": "Изображен предгрозовой пейзаж, в центре дугообразный берег озера, на противоположном берегу в центре белый одноэтажный дом под голубой крышей, слева от него кипарис, справа в глубине еще один белый дом. В правом нижнем углу у берега две лодки. Небо темно-синее с фиолетовыми сполохами, которые отражаются в воде. В озере отражаются также белые стены дома.",
+          "moreTitle": null,
+          "more": null,
+          "cta": null
+        }
+      ],
+      "seo": null,
+      "medium": "Холст, акрил",
+      "dimensions": null,
+      "materials": [
+        "Холст",
+        "Акрил"
+      ],
+      "location": null,
+      "availability": null,
+      "seriesSlug": null,
+      "workIds": []
+    }
+  ],
+  "landing": {
+    "sections": [
+      {
+        "id": "hero",
+        "title": null,
+        "enabled": true
+      },
+      {
+        "id": "featured",
+        "title": "Избранные работы",
+        "enabled": true
+      },
+      {
+        "id": "catalogue",
+        "title": "Каталог",
+        "enabled": true
+      }
+    ],
+    "hero": {
+      "eyebrow": "Catalogue raisonné",
+      "headline": "Вениамин Клецель",
+      "subtitle": "Каталог живописных работ",
+      "primaryCta": {
+        "label": "Смотреть работы",
+        "href": "/physical-works",
+        "kind": "site"
+      },
+      "secondaryCta": {
+        "label": "Весь каталог",
+        "href": "/works",
+        "kind": "site"
+      }
+    },
+    "ticker": null,
+    "showreel": null,
+    "stats": [],
+    "featured": [
+      {
+        "type": "physical-work",
+        "key": "kletzel-004"
+      },
+      {
+        "type": "physical-work",
+        "key": "kletzel-002"
+      }
+    ],
+    "partners": [],
+    "announcements": [],
+    "events": [],
+    "newsletter": null
+  }
+}

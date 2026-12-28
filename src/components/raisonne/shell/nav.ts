@@ -246,7 +246,7 @@ export function footerModeFor(pathname: string | null): FooterMode {
 const SEGMENT_LABELS: Record<string, string> = {
   works: 'Works',
   immersive: 'Immersive',
-  'physical-works': 'Physical works',
+  'physical-works': 'Живопись',
   exhibitions: 'Exhibitions',
   collaborations: 'Collaborations',
   awards: 'Awards',

@@ -18,8 +18,8 @@ import { slot } from '@/lib/theme';
 export function generateMetadata(): Metadata {
   const { artist } = getSiteData();
   return pageMetadata('physical-works', {
-    title: 'Physical works',
-    description: `Physical and phygital works by ${artist.name}.`,
+    title: 'Живопись',
+    description: `Живописные работы — ${artist.name}.`,
     path: '/physical-works',
   });
 }
@@ -34,14 +34,13 @@ export default async function PhysicalWorksPage({ searchParams }: { searchParams
     views: ALL_VIEWS,
     defaultView: 'grid',
     defaultSort: 'featured',
-    searchPlaceholder: 'Search physical works',
+    searchPlaceholder: 'Поиск по работам',
     facets: ['medium', 'year'],
-    noun: 'physical work',
-    nounPlural: 'physical works',
+    noun: 'работа',
+    nounPlural: 'работы',
     empty: {
-      title: 'No physical works yet',
-      description:
-        'Prints, tapestries, sculptures and other objects, with the digital works they come from, appear here once the artist adds one.',
+      title: 'Работ пока нет',
+      description: 'Работы появятся здесь после добавления в каталог.',
     },
   };
 
@@ -49,8 +48,8 @@ export default async function PhysicalWorksPage({ searchParams }: { searchParams
 
   return (
     <CatalogueListPage
-      title="Physical works"
-      description={`Works by ${data.artist.name} that exist as objects: what each one is made of, how large it is, and the digital work behind it.`}
+      title="Живопись"
+      description={`Работы — ${data.artist.name}: техника, размеры, сохранность и архивные сведения.`}
       state={state}
       config={config}
       entries={physicalWorkEntries(data)}

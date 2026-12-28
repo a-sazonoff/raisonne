@@ -357,7 +357,7 @@ export function physicalWorkEntry(record: PhysicalWork): CatalogueEntry {
     featured: record.featured,
     oneOfOne: true,
     interactive: false,
-    status: record.availability,
+    status: null,
     meta: clean([record.year !== null ? String(record.year) : null, record.medium, record.dimensions]),
     search: haystack([
       record.title,

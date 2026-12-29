@@ -344,7 +344,7 @@ export function physicalWorkEntry(record: PhysicalWork): CatalogueEntry {
     externalHref: null,
     media: assetMedia(record.cover),
     hoverStill: null,
-    fit: record.medium === 'Графика' ? 'contain' : 'cover',
+    fit: record.medium === 'Drawings' ? 'contain' : 'cover',
     year: record.year,
     date: record.year !== null ? `${record.year}-06-30` : null,
     kind: record.medium ? term(record.medium) : null,
@@ -361,6 +361,7 @@ export function physicalWorkEntry(record: PhysicalWork): CatalogueEntry {
     meta: clean([record.year !== null ? String(record.year) : null, record.medium, record.dimensions]),
     search: haystack([
       record.title,
+      record.originalTitle,
       record.subtitle,
       record.description,
       record.medium,

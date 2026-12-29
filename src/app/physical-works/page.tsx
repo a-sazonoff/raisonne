@@ -18,8 +18,8 @@ import { slot } from '@/lib/theme';
 export function generateMetadata(): Metadata {
   const { artist } = getSiteData();
   return pageMetadata('physical-works', {
-    title: 'Живопись',
-    description: `Живописные работы — ${artist.name}.`,
+    title: 'Paintings',
+    description: `Paintings and drawings by ${artist.name}.`,
     path: '/physical-works',
   });
 }
@@ -34,13 +34,13 @@ export default async function PhysicalWorksPage({ searchParams }: { searchParams
     views: ALL_VIEWS,
     defaultView: 'grid',
     defaultSort: 'featured',
-    searchPlaceholder: 'Поиск по работам',
+    searchPlaceholder: 'Search works',
     facets: ['medium', 'year'],
-    noun: 'работа',
-    nounPlural: 'работы',
+    noun: 'work',
+    nounPlural: 'works',
     empty: {
-      title: 'Работ пока нет',
-      description: 'Работы появятся здесь после добавления в каталог.',
+      title: 'No works yet',
+      description: 'Works appear here once they are added to the catalogue.',
     },
   };
 
@@ -48,8 +48,8 @@ export default async function PhysicalWorksPage({ searchParams }: { searchParams
 
   return (
     <CatalogueListPage
-      title="Живопись"
-      description={`Работы — ${data.artist.name}: техника, размеры, сохранность и архивные сведения.`}
+      title="Paintings"
+      description={`Works by ${data.artist.name}: medium, dimensions, condition, and archival records.`}
       state={state}
       config={config}
       entries={physicalWorkEntries(data)}

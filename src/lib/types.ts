@@ -526,6 +526,8 @@ export interface Immersive extends RecordBase {
 
 /** A physical or phygital work. */
 export interface PhysicalWork extends RecordBase {
+  /** Original title in another language (e.g. Russian), shown separately from the English display title. */
+  originalTitle?: string | null;
   medium: string | null;
   dimensions: string | null;
   materials: string[];

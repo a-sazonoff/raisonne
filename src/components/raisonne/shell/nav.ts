@@ -80,7 +80,7 @@ export function siteNav(
 
   const series = data.series.filter(item => !item.hidden && item.kind !== 'one-of-one');
   const graphicsCount = data.physicalWorks.filter(
-    item => item.medium === 'Графика' || item.materials?.includes('Графика') || item.tags?.includes('Графика'),
+    item => item.medium === 'Drawings' || item.materials?.includes('Drawings') || item.tags?.includes('Drawings'),
   ).length;
   const oneOfOneSeries = data.series.filter(item => !item.hidden && item.kind === 'one-of-one');
   const oneOfOneWorks = data.works.filter(
@@ -109,8 +109,8 @@ export function siteNav(
       : null,
     graphicsCount > 0
       ? {
-          href: `/works?medium=${encodeURIComponent('Графика')}`,
-          label: 'Графика',
+          href: `/works?medium=${encodeURIComponent('Drawings')}`,
+          label: 'Drawings',
           description: 'Drawings and graphic works on paper.',
           count: graphicsCount,
         }
@@ -246,7 +246,7 @@ export function footerModeFor(pathname: string | null): FooterMode {
 const SEGMENT_LABELS: Record<string, string> = {
   works: 'Works',
   immersive: 'Immersive',
-  'physical-works': 'Живопись',
+  'physical-works': 'Paintings',
   exhibitions: 'Exhibitions',
   collaborations: 'Collaborations',
   awards: 'Awards',

@@ -148,12 +148,13 @@ export function immersiveFacts(immersive: Immersive): Fact[] {
 
 export function physicalWorkFacts(physical: PhysicalWork, seriesTitle?: string | null): Fact[] {
   return factList(
+    fact('Original title (RU)', physical.originalTitle),
     fact('Year', physical.year),
     fact('Medium', physical.medium),
     fact('Dimensions', physical.dimensions),
     fact('Materials', joined(physical.materials)),
     fact('Location', physical.location),
-    fact('Availability', physical.availability),
+    fact('Collection', physical.availability),
     physical.seriesSlug
       ? fact('Series', seriesTitle ?? physical.seriesSlug, `/works/${encodeURIComponent(physical.seriesSlug)}`)
       : null,

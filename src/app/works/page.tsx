@@ -44,7 +44,7 @@ function typeOptions(data: SiteData): { value: CatalogueTypeFilter | ''; label: 
     { value: 'work', label: worksLabel(data.settings) },
     { value: ONE_OF_ONE_TYPE, label: 'One of ones' },
     { value: 'installation', label: 'Immersive' },
-    { value: 'physical-work', label: 'Живопись' },
+    { value: 'physical-work', label: 'Paintings' },
     { value: 'exhibition', label: 'Exhibitions' },
     { value: 'collaboration', label: 'Collaborations' },
     { value: 'award', label: 'Awards' },

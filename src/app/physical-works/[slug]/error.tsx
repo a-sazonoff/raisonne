@@ -9,7 +9,7 @@ export default function PhysicalWorkError({ error, retry }: { error: Error & { d
       retry={retry}
       title="This work could not be shown"
       backHref="/physical-works"
-      backLabel="Вся живопись"
+      backLabel="All paintings"
     />
   );
 }

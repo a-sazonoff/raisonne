@@ -67,9 +67,9 @@ export default async function PhysicalWorkPage({ params }: { params: Params }) {
 
   return (
     <Container className="flex flex-col gap-10 pt-6 pb-16 md:gap-12 md:pb-24">
-      <RecordBreadcrumb parents={[{ href: '/physical-works', label: 'Живопись' }]} current={physical.title} />
+      <RecordBreadcrumb parents={[{ href: '/physical-works', label: 'Paintings' }]} current={physical.title} />
       <BreadcrumbJsonLd
-        items={[{ name: 'Живопись', path: '/physical-works' }, { name: physical.title, path: pathFor(physical.slug) }]}
+        items={[{ name: 'Paintings', path: '/physical-works' }, { name: physical.title, path: pathFor(physical.slug) }]}
       />
       <JsonLd
         data={productJsonLd({
@@ -81,7 +81,7 @@ export default async function PhysicalWorkPage({ params }: { params: Params }) {
       />
 
       <RecordHero
-        eyebrow={physical.medium === 'Графика' ? 'Графика' : 'Живопись'}
+        eyebrow={physical.medium === 'Drawings' ? 'Drawing' : 'Painting'}
         title={physical.title}
         subtitle={physical.subtitle}
         description={physical.description}

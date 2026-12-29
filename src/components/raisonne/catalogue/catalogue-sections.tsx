@@ -54,7 +54,7 @@ const SECTIONS: SectionDefinition[] = [
   },
   {
     id: 'physical-work',
-    label: 'Живопись',
+    label: 'Paintings',
     description: 'Objects and phygital works that exist off the chain.',
     href: '/physical-works',
   },

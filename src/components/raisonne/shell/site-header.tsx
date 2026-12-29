@@ -42,12 +42,12 @@ export function SiteHeader({
 }) {
   return (
     <header data-shell="header" className="sticky top-0 z-40 border-b bg-background print:hidden">
-      <Container className="flex h-14 items-center gap-2">
+      <Container className="flex h-[72px] items-center gap-3 sm:h-20">
         <Link
           href="/"
-          className="-mx-1.5 min-w-0 truncate rounded-md px-1.5 py-1 text-base font-semibold tracking-tight outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
+          className="-mx-1.5 min-w-0 truncate rounded-md px-1.5 py-1 text-base font-semibold tracking-[0.06em] uppercase outline-none focus-visible:ring-3 focus-visible:ring-ring/50 sm:text-xl"
         >
-          {artist.name}
+          KLETZEL ART FOUNDATION
         </Link>
         <div className="ml-auto flex items-center gap-1">
           {packLinks.length > 0 ? (

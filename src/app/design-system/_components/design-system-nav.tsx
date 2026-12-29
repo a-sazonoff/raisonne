@@ -91,7 +91,7 @@ export function DesignSystemNav({
   return (
     <nav
       aria-label={label}
-      className="sticky top-14 z-30 -mx-4 border-b bg-background px-4 sm:-mx-6 sm:px-6 lg:top-20 lg:mx-0 lg:max-h-[calc(100svh-6rem)] lg:self-start lg:overflow-y-auto lg:border-0 lg:bg-transparent lg:px-0"
+      className="sticky top-[72px] z-30 -mx-4 border-b bg-background px-4 sm:top-20 sm:-mx-6 sm:px-6 lg:top-20 lg:mx-0 lg:max-h-[calc(100svh-6rem)] lg:self-start lg:overflow-y-auto lg:border-0 lg:bg-transparent lg:px-0"
     >
       {/* Phones and tablets: one row of the four groups. */}
       <ul ref={barRef} className="flex gap-1 overflow-x-auto py-2 [scrollbar-width:none] lg:hidden">

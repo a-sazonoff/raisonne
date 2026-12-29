@@ -64,7 +64,7 @@ export function MainNav({ groups, className }: { groups: NavGroup[]; className?:
                 <NavigationMenuLink
                   aria-current={isActivePath(pathname, single.href) ? 'page' : undefined}
                   className={cn(
-                    'h-9 px-2.5 font-medium text-muted-foreground',
+                    'h-10 px-3 text-[0.9375rem] font-medium text-muted-foreground',
                     isActivePath(pathname, single.href) && 'bg-muted text-foreground',
                   )}
                   render={<Link href={single.href} />}
@@ -79,7 +79,7 @@ export function MainNav({ groups, className }: { groups: NavGroup[]; className?:
             <NavigationMenuItem key={group.id} value={group.id}>
               <NavigationMenuTrigger
                 data-current-group={active ? '' : undefined}
-                className={cn('text-muted-foreground', active && 'text-foreground')}
+                className={cn('h-10 px-3 text-[0.9375rem] text-muted-foreground', active && 'text-foreground')}
                 onClick={() => setValue(current => (current === group.id ? null : group.id))}
               >
                 {group.label}
@@ -181,8 +181,10 @@ export function MobileNav({
 
   return (
     <Sheet open={open} onOpenChange={setOpen}>
-      <SheetTrigger render={<Button variant="ghost" size="icon" className={className} aria-label="Open menu" />}>
-        <MenuIcon aria-hidden="true" />
+      <SheetTrigger
+        render={<Button variant="ghost" size="icon-lg" className={cn('size-11', className)} aria-label="Open menu" />}
+      >
+        <MenuIcon aria-hidden="true" className="size-6" />
       </SheetTrigger>
       <SheetContent side="right" className="overflow-y-auto">
         <SheetHeader className="pr-12">

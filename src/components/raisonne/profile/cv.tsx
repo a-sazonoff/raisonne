@@ -99,7 +99,7 @@ export function Cv({
       className={cn('grid gap-x-12 lg:grid-cols-[12rem_minmax(0,1fr)] xl:gap-x-16 print:block', className)}
     >
       <aside className="hidden lg:block print:hidden">
-        <nav aria-label="On this page" className="sticky top-14 flex flex-col gap-3 py-10 md:py-12">
+        <nav aria-label="On this page" className="sticky top-[72px] flex flex-col gap-3 py-10 sm:top-20 md:py-12">
           <p className="text-sm font-medium">On this page</p>
           <ul className="flex flex-col gap-0.5 border-l border-border">
             {contents.map(entry => (
